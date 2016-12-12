@@ -5,6 +5,6 @@ First install the Package Manager https://packagecontrol.io/installation
 * Emmet
 * SideBarEnhancements
 * ReactTemplates
-* SublimeCodeIntel
+* TernJS provides real code complete and replaces (SublimeCodeIntel)
 * SublimeLinter
 * SublimeLinter-contrib-eslinter
